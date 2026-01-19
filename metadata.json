@@ -1,0 +1,7 @@
+{
+  "name": "YABA Gym",
+  "description": "High-end, conversion-focused website for a local gym business featuring dark mode aesthetics, responsive design, and lead generation tools.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
